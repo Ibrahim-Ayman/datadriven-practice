@@ -18,7 +18,7 @@ Scored work from [DataDriven](https://datadriven.io/u/hema), committed here as i
 | [Open Wounds](./practice/sql/open-wounds) | SQL | Hard | 2026-11-08 |
 | [The Hourly Bucket](./practice/python/the-hourly-bucket) | Python | Medium | 2026-11-07 |
 | [Peak Spending Month](./practice/sql/peak-spending-month) | SQL | Easy | 2026-11-07 |
-| [The Full Picture](./practice/sql/the-full-picture) | SQL | Easy | 2026-11-03 |
+| [The Full Picture](./practice/sql/the-full-picture) | SQL | Hard | 2026-11-03 |
 | [Click-Through by Campaign](./practice/sql/click-through-by-campaign) | SQL | Medium | 2026-11-01 |
 | [Stock Status](./practice/sql/stock-status) | SQL | Medium | 2026-10-28 |
 | [Error Category Breakdown](./practice/sql/error-category-breakdown) | SQL | Medium | 2026-10-27 |
