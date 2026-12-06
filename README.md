@@ -28,7 +28,7 @@ Scored work from [DataDriven](https://datadriven.io/u/hema), committed here as i
 | [Presence vs. Participation](./practice/sql/presence-vs-participation) | SQL | Medium | 2026-10-24 |
 | [Deployment Duration by Status](./practice/sql/deployment-duration-by-status) | SQL | Easy | 2026-10-23 |
 | [The Long Run](./practice/python/the-long-run) | Python | Easy | 2026-10-22 |
-| [The Horizon Scanner](./practice/python/the-horizon-scanner) | Python | Medium | 2026-10-21 |
+| [The Horizon Scanner](./practice/python/the-horizon-scanner) | Python | Hard | 2026-10-21 |
 | [Distinct Product Categories](./practice/sql/distinct-product-categories) | SQL | Easy | 2026-10-21 |
 | [Where You Stand](./practice/sql/where-you-stand) | SQL | Hard | 2026-10-19 |
 | [Who Came First](./practice/python/who-came-first) | Python | Easy | 2026-10-17 |
