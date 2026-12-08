@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/hema), committed here as i
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Top Repos by Successful Builds](./practice/sql/top-repos-by-successful-builds) | SQL | Easy | 2026-12-08 |
 | [Live Wire](./practice/sql/live-wire) | SQL | Medium | 2026-12-05 |
 | [Who Comes Early](./practice/sql/who-comes-early) | SQL | Hard | 2026-12-02 |
 | [The First Door](./practice/sql/the-first-door) | SQL | Medium | 2026-11-29 |
