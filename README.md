@@ -38,7 +38,7 @@ Scored work from [DataDriven](https://datadriven.io/u/hema), committed here as i
 | [Making the Menu](./practice/sql/making-the-menu) | SQL | Easy | 2026-10-21 |
 | [Where You Stand](./practice/sql/where-you-stand) | SQL | Hard | 2026-10-19 |
 | [Who Came First](./practice/python/who-came-first) | Python | Easy | 2026-10-17 |
-| [Top Metric Values](./practice/sql/top-metric-values) | SQL | Easy | 2026-10-17 |
+| [People by the Numbers](./practice/sql/people-by-the-numbers) | SQL | Easy | 2026-10-17 |
 | [The Quiet Middle](./practice/sql/the-quiet-middle) | SQL | Medium | 2026-10-14 |
 | [When the Build Breaks](./practice/sql/when-the-build-breaks) | SQL | Medium | 2026-10-13 |
 | [Screen Time](./practice/sql/screen-time) | SQL | Medium | 2026-10-12 |
