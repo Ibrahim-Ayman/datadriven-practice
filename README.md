@@ -23,7 +23,7 @@ Scored work from [DataDriven](https://datadriven.io/u/hema), committed here as i
 | [The Floor Price](./practice/sql/the-floor-price) | SQL | Medium | 2026-11-13 |
 | [Open Wounds](./practice/sql/open-wounds) | SQL | Hard | 2026-11-08 |
 | [No Quiet Nights](./practice/python/no-quiet-nights) | Python | Medium | 2026-11-07 |
-| [Peak Spending Month](./practice/sql/peak-spending-month) | SQL | Easy | 2026-11-07 |
+| [Heavy Weather](./practice/sql/heavy-weather) | SQL | Easy | 2026-11-07 |
 | [Earning Their Keep](./practice/sql/earning-their-keep) | SQL | Hard | 2026-11-03 |
 | [The Cold Shoulder](./practice/sql/the-cold-shoulder) | SQL | Medium | 2026-11-01 |
 | [Nothing Left to Sell](./practice/sql/nothing-left-to-sell) | SQL | Medium | 2026-10-28 |
