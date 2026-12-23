@@ -46,7 +46,7 @@ Scored work from [DataDriven](https://datadriven.io/u/hema), committed here as i
 | [Back Again](./practice/sql/back-again) | SQL | Medium | 2026-10-11 |
 | [Versions of the Truth](./practice/sql/versions-of-the-truth) | SQL | Hard | 2026-10-10 |
 | [Barely Standing](./practice/sql/barely-standing) | SQL | Hard | 2026-10-09 |
-| [First Time Learners Per Day](./practice/sql/first-time-learners-per-day) | SQL | Medium | 2026-10-08 |
+| [First Day of Class](./practice/sql/first-day-of-class) | SQL | Medium | 2026-10-08 |
 | [Service Budget per Head](./practice/sql/service-budget-per-head) | SQL | Hard | 2026-10-07 |
 
 <!-- datadriven:index:end -->
