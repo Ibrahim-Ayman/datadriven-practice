@@ -40,7 +40,7 @@ Scored work from [DataDriven](https://datadriven.io/u/hema), committed here as i
 | [Who Came First](./practice/python/who-came-first) | Python | Easy | 2026-10-17 |
 | [Top Metric Values](./practice/sql/top-metric-values) | SQL | Easy | 2026-10-17 |
 | [The Quiet Middle](./practice/sql/the-quiet-middle) | SQL | Medium | 2026-10-14 |
-| [Build Success vs Failure by Repo](./practice/sql/build-success-vs-failure-by-repo) | SQL | Medium | 2026-10-13 |
+| [When the Build Breaks](./practice/sql/when-the-build-breaks) | SQL | Medium | 2026-10-13 |
 | [Platform Speed](./practice/sql/platform-speed) | SQL | Medium | 2026-10-12 |
 | [The Address Surgeon](./practice/python/the-address-surgeon) | Python | Hard | 2026-10-11 |
 | [Back Again](./practice/sql/back-again) | SQL | Medium | 2026-10-11 |
