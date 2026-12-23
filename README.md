@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/hema), committed here as i
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Many Receipts, Few Faces](./practice/sql/many-receipts-few-faces) | SQL | Easy | 2026-12-23 |
 | [Room to Run](./practice/sql/room-to-run) | SQL | Medium | 2026-12-14 |
 | [Server With Most Errors](./practice/sql/server-with-most-errors) | SQL | Easy | 2026-12-13 |
 | [Symmetric Reply Network](./practice/sql/symmetric-reply-network) | SQL | Hard | 2026-12-12 |
