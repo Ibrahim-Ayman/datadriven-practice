@@ -13,7 +13,7 @@ Scored work from [DataDriven](https://datadriven.io/u/hema), committed here as i
 | [Symmetric Reply Network](./practice/sql/symmetric-reply-network) | SQL | Hard | 2026-12-12 |
 | [The Merit Circle](./practice/sql/the-merit-circle) | SQL | Easy | 2026-12-11 |
 | [Users With Purchase Events](./practice/sql/users-with-purchase-events) | SQL | Easy | 2026-12-10 |
-| [Top Repos by Successful Builds](./practice/sql/top-repos-by-successful-builds) | SQL | Easy | 2026-12-08 |
+| [All Green](./practice/sql/all-green) | SQL | Easy | 2026-12-08 |
 | [Live Wire](./practice/sql/live-wire) | SQL | Medium | 2026-12-05 |
 | [Who Comes Early](./practice/sql/who-comes-early) | SQL | Hard | 2026-12-02 |
 | [The First Door](./practice/sql/the-first-door) | SQL | Medium | 2026-11-29 |
