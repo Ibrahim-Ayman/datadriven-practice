@@ -21,7 +21,7 @@ Scored work from [DataDriven](https://datadriven.io/u/hema), committed here as i
 | [Repeat Offenders](./practice/sql/repeat-offenders) | SQL | Hard | 2026-11-28 |
 | [Where Quality Breaks](./practice/sql/where-quality-breaks) | SQL | Medium | 2026-11-17 |
 | [Dirty Tables](./practice/sql/dirty-tables) | SQL | Hard | 2026-11-15 |
-| [The Floor Price](./practice/sql/the-floor-price) | SQL | Medium | 2026-11-13 |
+| [Sky High](./practice/sql/sky-high) | SQL | Medium | 2026-11-13 |
 | [Open Wounds](./practice/sql/open-wounds) | SQL | Hard | 2026-11-08 |
 | [No Quiet Nights](./practice/python/no-quiet-nights) | Python | Medium | 2026-11-07 |
 | [Heavy Weather](./practice/sql/heavy-weather) | SQL | Easy | 2026-11-07 |
