@@ -31,7 +31,7 @@ Scored work from [DataDriven](https://datadriven.io/u/hema), committed here as i
 | [Anatomy of a Crash](./practice/sql/anatomy-of-a-crash) | SQL | Medium | 2026-10-27 |
 | [Well Traveled](./practice/python/well-traveled) | Python | Medium | 2026-10-25 |
 | [Keys to the Kingdom](./practice/sql/keys-to-the-kingdom) | SQL | Easy | 2026-10-25 |
-| [User Sessions on Specific Days](./practice/sql/user-sessions-on-specific-days) | SQL | Easy | 2026-10-24 |
+| [Either Side of Sunday](./practice/sql/either-side-of-sunday) | SQL | Easy | 2026-10-24 |
 | [Presence vs. Participation](./practice/sql/presence-vs-participation) | SQL | Medium | 2026-10-24 |
 | [One and the Same](./practice/sql/one-and-the-same) | SQL | Medium | 2026-10-23 |
 | [The Long Run](./practice/python/the-long-run) | Python | Medium | 2026-10-22 |
