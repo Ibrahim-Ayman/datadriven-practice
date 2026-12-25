@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/hema), committed here as i
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [The Understudies](./practice/sql/the-understudies) | SQL | Easy | 2026-12-25 |
 | [Many Receipts, Few Faces](./practice/sql/many-receipts-few-faces) | SQL | Easy | 2026-12-23 |
 | [Room to Run](./practice/sql/room-to-run) | SQL | Medium | 2026-12-14 |
 | [Trouble in the Fleet](./practice/sql/trouble-in-the-fleet) | SQL | Easy | 2026-12-13 |
